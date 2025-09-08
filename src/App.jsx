@@ -3,19 +3,9 @@ import UploadForm from './components/UploadForm';
 import './App.css';
 
 function App() {
+  // Apan container aani extra footer kadhun takla, karan UploadForm madhe sagla ahe.
   return (
-    <div className="container">
-      <header>
-        <h1>OMR Sheet Scorer</h1>
-        <p>Upload an OMR sheet to score it using Gemini AI</p>
-      </header>
-      <main>
-        <UploadForm />
-      </main>
-      <footer>
-        <p>Built with React & Flask</p>
-      </footer>
-    </div>
+    <UploadForm />
   );
 }
 
